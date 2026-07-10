@@ -11,7 +11,7 @@ A friendly AI assistant bot for Telegram powered by Google's Gemini AI.
 
 1. **Clone the repository**:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/shafayat83/GeminiTelegramBot.git
    cd Gemini
    ```
 
